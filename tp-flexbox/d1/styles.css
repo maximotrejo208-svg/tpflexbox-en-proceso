@@ -1,0 +1,8 @@
+.logo {
+    display: flex;
+}
+.enlaces {
+    display: flex;
+    justify-content: flex-end;
+
+}

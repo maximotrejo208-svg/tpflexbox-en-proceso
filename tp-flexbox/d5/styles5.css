@@ -1,0 +1,8 @@
+.layout {
+    display: flex;
+}
+.sidebar {
+    background-color: rgb(60, 18, 245);
+    height: 800px;
+    width: 200px;
+}

@@ -1,0 +1,12 @@
+.secciones {
+    display: flex;
+}
+.intro{
+    order: 2;
+}
+.info{
+    order: 3;
+}
+.destacado {
+    order: 1;
+}
